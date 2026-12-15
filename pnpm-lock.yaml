@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       tldts:
-        specifier: 7.6.7
-        version: 7.6.7
+        specifier: 7.6.8
+        version: 7.6.8
     devDependencies:
       '@types/node':
         specifier: 24.19.2
@@ -144,11 +144,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  tldts-core@7.6.7:
-    resolution: {integrity: sha512-XKwBJNIoQbr1fSjG8c5XMlmRX4MEuSRSqKfwf/F7sfhRVAWR/azbpUdPJCnKo2c3T9bemDgCKPqAAH30Lr9k2A==}
+  tldts-core@7.6.8:
+    resolution: {integrity: sha512-CChhaCa8RBvOIB7nSEntIWHyh9OBUr0ZrrBEDRhBf8BqCeXqzZcDQMEArtwdMRPrgWNXNMburI7RbkPnrcaKQg==}
 
-  tldts@7.6.7:
-    resolution: {integrity: sha512-NXpO45vQGNakb48p6aosE8msUBe6DxBZQd3bRObCe5EXCYwRRrQLWQ26/cwaQbvMHvh6dsZn/c2QEzeBjPDRhw==}
+  tldts@7.6.8:
+    resolution: {integrity: sha512-ThrKz/7EJkhuYCHG89H9uWdrC22NGdmCVe741AiKpOTqVak56tpcx5U6GZGVS91tpOeuyNkrmlbuV5PumPgNdg==}
     hasBin: true
 
   typescript@7.0.2:
@@ -225,11 +225,11 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  tldts-core@7.6.7: {}
+  tldts-core@7.6.8: {}
 
-  tldts@7.6.7:
+  tldts@7.6.8:
     dependencies:
-      tldts-core: 7.6.7
+      tldts-core: 7.6.8
 
   typescript@7.0.2:
     optionalDependencies:
